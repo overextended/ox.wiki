@@ -4,7 +4,8 @@ Based on the setInterval function provided in V8. The following two functions ar
 CreateThread(function()
 	while true do
 		print('hello', 'world')
-	Wait(0)
+		Wait(0)
+	end
 end)
 ```
 

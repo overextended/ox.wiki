@@ -1,5 +1,3 @@
-# Using pe-lualib
-
 Add the following line before any other files in fxmanifest.lua.
 
 ```lua
